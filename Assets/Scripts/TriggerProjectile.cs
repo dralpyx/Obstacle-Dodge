@@ -1,0 +1,15 @@
+using System;
+using UnityEngine;
+
+public class TriggerProjectile : MonoBehaviour
+{
+
+    [SerializeField] GameObject projectile;
+    void OnTriggerEnter(Collider other)
+    {
+        if(other.gameObject.tag == "Player")
+        {
+            projectile.SetActive(true);
+        }
+    }
+}
